@@ -1,0 +1,9 @@
+node_modules/
+*.log
+*.sqlite
+*.sqlite-*
+.env
+coverage/
+.npm-cache/
+test-results/
+.dependency-backup/

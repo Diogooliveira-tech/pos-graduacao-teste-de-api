@@ -1,5 +1,6 @@
 module.exports = {
     testEnvironment: 'node',
+    roots: ['<rootDir>/test'],
     reporters: [
         'default',
         ['jest-stare', {

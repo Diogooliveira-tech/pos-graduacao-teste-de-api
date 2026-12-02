@@ -1,24 +1,33 @@
-# Nome do Projeto
+# Testes de API da pós-graduação
 
-Descrição breve do projeto.
+Exercícios da disciplina e um laboratório completo para executar a aplicação e os testes localmente.
 
-## Instalação
+## Laboratório local
 
-Siga os passos abaixo para configurar o ambiente de desenvolvimento:
+A pasta [laboratorio-local](laboratorio-local/README.md) contém frontend, backend Express, SQLite, Swagger e testes Jest/Supertest, com banco isolado para os testes.
 
-1. Clone o repositório:
+```powershell
+cd laboratorio-local
+npm ci
+npm test
+npm start
+```
 
-   ```sh
-   git clone https://github.com/Diogooliveira-tech/pos-graduacao-teste-de-api
+Abra <http://localhost:3000> e entre com **admin / admin** (demonstração). Veja o [guia completo](laboratorio-local/aulas1/crud_clientes_node/README.md) para configurar o ambiente e praticar o CRUD.
 
-2. Navegue até o diretório do projeto:
-   cd nome-do-repositorio
+## Exercícios originais
 
-3. Instale as dependências:
-   npm install
+Os exercícios e comandos existentes continuam na raiz. As duas suítes de teste são executadas separadamente.
 
-4. Inicie o projeto:
-   npm start
+```powershell
+git clone https://github.com/Diogooliveira-tech/pos-graduacao-teste-de-api
+cd pos-graduacao-teste-de-api
+npm install
+npm test
+```
 
-### Para rodar todos os teste: npm run test
-### Para rodar teste da pasta conteudo: npm run test:crud_conteudo
+Para executar somente os testes de conteúdo:
+
+```powershell
+npm run test:crud_conteudo
+```

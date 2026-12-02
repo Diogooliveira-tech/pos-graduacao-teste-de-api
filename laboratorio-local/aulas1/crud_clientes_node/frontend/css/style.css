@@ -1,0 +1,10 @@
+body { font-family: Arial, sans-serif; background: #f5f7f8; color: #243238; }
+main.container { max-width: 1140px; }
+.card { border: 1px solid #dce3e6; border-radius: .65rem; box-shadow: 0 3px 12px #182f3810; }
+label { font-weight: 600; }
+.btn-primary { background-color: #28685d; border-color: #28685d; }
+.btn-primary:hover, .btn-primary:focus { background-color: #205248; border-color: #205248; }
+.table td { vertical-align: middle; overflow-wrap: anywhere; min-width: 110px; max-width: 340px; white-space: pre-wrap; }
+.table td:last-child { min-width: 160px; }
+form { scroll-margin-top: 1rem; }
+[hidden] { display: none !important; }
