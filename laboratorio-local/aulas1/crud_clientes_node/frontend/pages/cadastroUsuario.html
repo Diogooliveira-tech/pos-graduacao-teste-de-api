@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Usuários | Laboratório de API</title>
+    <link rel="stylesheet" href="/vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header id="menu"></header>
+    <main class="container py-4">
+        <h1 class="h2 mb-4">Cadastro de Usuários</h1>
+        <div id="feedback" role="status" aria-live="polite" hidden></div>
+        <form id="userForm" class="card card-body mb-4">
+            <div class="form-group">
+                <label for="nome">Nome</label>
+                <input id="nome" type="text" class="form-control" required>
+            </div>
+            <div class="form-group">
+                <label for="telefone">Telefone</label>
+                <input id="telefone" type="tel" class="form-control" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input id="email" type="email" class="form-control" required>
+            </div>
+            <div class="form-group">
+                <label for="senha">Senha</label>
+                <input id="senha" type="password" class="form-control" required autocomplete="new-password" placeholder="Senha">
+            </div>
+            <div>
+                <button id="submitBtn" type="submit" class="btn btn-primary">Cadastrar Usuário</button>
+                <button id="cancelEditBtn" type="button" class="btn btn-secondary ml-2" hidden>Cancelar edição</button>
+            </div>
+        </form>
+        <h2 class="h4">Registros cadastrados</h2>
+        <div class="table-responsive">
+            <table class="table table-bordered bg-white">
+                <thead class="thead-dark"><tr><th scope="col">Nome</th><th scope="col">Telefone</th><th scope="col">Email</th><th scope="col">Ações</th></tr></thead>
+                <tbody id="userList"></tbody>
+            </table>
+        </div>
+    </main>
+    <div id="confirmDeleteModal" class="modal fade" tabindex="-1" role="dialog" aria-labelledby="confirmDeleteTitle" aria-hidden="true">
+        <div class="modal-dialog" role="document"><div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title h5" id="confirmDeleteTitle">Excluir registro</h2>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Fechar"><span aria-hidden="true">&times;</span></button>
+            </div>
+            <div class="modal-body">Tem certeza de que deseja excluir este registro?</div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-dismiss="modal">Cancelar</button>
+                <button type="button" class="btn btn-danger" id="confirmDeleteBtn">Excluir</button>
+            </div>
+        </div></div>
+    </div>
+    <script src="/vendor/jquery.min.js"></script>
+    <script src="/vendor/bootstrap.bundle.min.js"></script>
+    <script src="/vendor/axios.min.js"></script>
+    <script src="/js/menu.js"></script>
+    <script src="/js/crud.js"></script>
+    <script src="/js/cadastroUsuarios.js"></script>
+</body>
+</html>

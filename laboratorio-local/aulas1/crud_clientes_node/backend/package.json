@@ -1,0 +1,21 @@
+{
+  "name": "crud-estudos-backend",
+  "version": "1.0.0",
+  "private": true,
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "bootstrap": "4.6.2",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "jquery": "^3.7.1",
+    "jquery-mask-plugin": "1.14.16",
+    "sqlite3": "^5.1.7",
+    "swagger-jsdoc": "6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
