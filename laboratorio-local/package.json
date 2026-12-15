@@ -1,0 +1,12 @@
+{
+  "name": "laboratorio-testes-api",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["aulas1/crud_clientes_node/backend", "PRIMEIRO-TEST"],
+  "scripts": {
+    "start": "npm start --workspace crud-estudos-backend",
+    "dev": "npm run dev --workspace crud-estudos-backend",
+    "test": "npm test --workspace primeiro-test"
+  },
+  "engines": { "node": ">=20" }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "crud-estudos",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node backend/app.js",
+    "dev": "node --watch backend/app.js",
+    "test": "npm --prefix ../../PRIMEIRO-TEST test"
+  }
+}
